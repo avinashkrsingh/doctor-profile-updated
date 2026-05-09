@@ -1,0 +1,21 @@
+{
+  "name": "doctor-profile",
+  "version": "1.0.0",
+  "private": true,
+  "homepage": "https://YOUR_GITHUB_USERNAME.github.io/doctor-profile",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "gh-pages -d dist"
+  },
+  "dependencies": {
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "vite": "latest",
+    "@vitejs/plugin-react": "latest",
+    "gh-pages": "latest"
+  }
+}
